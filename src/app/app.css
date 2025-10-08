@@ -1,0 +1,105 @@
+
+.task-list{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+/* General page styling */
+/*body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: gold;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  padding: 40px;
+  min-height: 100vh;
+  
+}
+*/
+/* Container for the to-do list */
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  background-color: blue;
+  
+}
+
+input[type="text"] {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+  font-size: 16px;
+  margin-left: 600px;
+  margin-right: 10px;
+}
+
+button {
+  padding: 10px 16px;
+  background-color: pink;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-right: 200px;
+  margin-left: 50px;
+}
+
+button:hover {
+  background-color: pink;
+}
+
+/* Task list styling */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  background:gold;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin-left: 600px;
+  
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-direction: row;
+  max-width: fit-content;
+  min-width:5px;
+  flex-wrap: wrap;
+  white-space: normal;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.task-list li:last-child {
+  border-bottom: none;
+}
+
+.task-list li button {
+  background-color: #dc3545;
+  padding: 6px 12px;
+  font-size: 14px;
+  
+  
+  
+}
+
+.task-list li button:hover {
+  background-color: #c82333;
+}
+.background{
+    background-color: aqua;
+}
+
+
+
+
+
